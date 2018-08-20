@@ -32,4 +32,4 @@ When calculating chance to hit, the base chance is equal to the attacker's skill
 
 * Nearby cover: This appears to be badly bugged. The net effect is, if the target is east or west of the attacker by at least 12, then chance to hit is reduced for closely adjacent walls or obstacles, based on the screen direction of the wall from the target: -7 if wall/obstacle is up-right or down-left from the target (based on the angled isometric view), -15 if wall/obstacle is down-right, and 0 if wall/obstacle is up-left or no nearby wall/obstacle. The penalty applies even if the wall/obstacle is not between the attacker and target, so just standing next to a wall can give a bonus. (It appears the first part was supposed to be just a range check, distance > 12.0, but isn't being calculated right. And, the direction checks appear wrong for the second part - probably should have been -7 for all directions.)
 
-* Capped to minimize of 0, maximum of 95
+* Capped to minimum of 0, maximum of 95
