@@ -1,1 +1,1 @@
-[Chance to hit calculations](https://github.com/melindil/FTSE/wiki/Chance-to-hit-calculations)
+[[Chance to hit calculations]]
