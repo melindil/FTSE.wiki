@@ -16,9 +16,9 @@ When calculating chance to hit, the base chance is equal to the attacker's skill
 
 * Difficulty level adjustments: Player targeting AI has +17 on easy, -9 on hard, -20 on insane. AI targeting player has -12 on easy, +12 on hard, and +40 on insane
 
-* +40 if target knocked down/unconscious, +20 if target has broken leg and isn't Rabid,
+* +40 if target knocked down/unconscious, +20 if target has broken leg and isn't Rabid
 
-* +10 if target is winded or concussed, if not Rabid
+* +10 if target is winded or concussed, if not Rabid (cumulative with above)
 
 * +20 if taget is prone and distance is less than 2 hexes
 
