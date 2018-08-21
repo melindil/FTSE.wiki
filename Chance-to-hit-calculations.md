@@ -2,13 +2,13 @@ When calculating chance to hit, the base chance is equal to the attacker's skill
 
 * Attacker injuries: -20 if left arm injured, -30 if winded or concussed, or -50 if blinded. Penalty is not applied if the attacker has the Rabid trait.
 
-* Penalty for targeted shot (-30 for targeting eyes, -20 for head, -15 for arms, -10(?) for legs)
+* Penalty for targeted shot (-30 for targeting eyes, -20 for head, -15 for arms or groin, -10 for legs)
 
 * If attacker is using a ranged weapon, target is using melee/unarmed, and the attacker is within distance of 3: subtract 1 - (distance / 3.0) * target's melee/unarmed skill * 0.33
 
 * Subtract target's AC
 
-* -10 if in a moving vehicle, -20 if driving?
+* -10 if in a moving vehicle, -20 if driving
 
 * -5 for each other Actor between attacker and target, max -20
 
