@@ -32,7 +32,10 @@ Once the critical effect roll is completed, it is used as a lookup into a table 
 
 **Note: There is a major bug in the critical effect determination for melee and unarmed. The code that looks up the appropriate effect, based on severity and aim location, doesn't read the table properly, and may even read into memory beyond the table. This has substantial effects on the probabilities of certain outcomes, the most noticeable of which is a much higher chance for a "torn apart" result (maximum damage multiplier) when using unarmed attack aimed at the left leg, than in any other scenario.**
 
-| Aim point | Bypass | Wicked | Knockdown | Injure | Bit 4 | Bit 5 | Knockout | Break | "Torn | Multiple |
-| | Defenses | Hit | | | | | | Weapon | Apart" | Effects |
+| Test | test |
+| ---  |  --- |
+| One. | Two. |
+
+| Aim point | Bypass Defenses | Wicked Hit | Knockdown | Injure | Bit 4 | Bit 5 | Knockout | Break Weapon | "Torn Apart" | Multiple Effects |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | | | | | |
