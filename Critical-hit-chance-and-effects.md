@@ -12,6 +12,16 @@ The following factors apply to determining if a hit is a critical hit:
 * For living targets: add (attacker's Doctor skill - 30) / 15
 * For mechanical target's: add (attacker's Science skill - 30) / 15
 * +5 if target is prone and attacker is using a weapon with range < 3
-* Bonus from to-hit roll: If the chance to hit exceeds the hit-chance roll by more than 10, then divide the difference by 10 and add
+* Bonus from to-hit roll: If the chance to hit exceeds the hit-chance roll by more than 10, then divide the difference by 10, round down, and add. Example: if chance to hit is 95%, and hit roll is 47, add (95-47) / 10 = 4 to critical chance.
 
 ### Critical effects
+
+If a critical hit is made, another roll is performed to determine the severity of the critical hit:
+
+* Start with a random roll from 0 to 99
+
+* Roll a random number between 1 and the difference between critical hit chance and critical hit roll. Example: if critical chance is 10%, and the critical hit roll was 3, then  choose a random value from 1 to (10 - 3 = 7) and add that value to the first roll.
+
+* Multiply the current value by 1.2 if the attacker has the Better Criticals perk (take note that this isn't adding a constant 20 to the roll, so low outcomes are still possible)
+
+* If attacker has the Heavy Handed trait, reduce the roll by a random factor from 0 to the value of the roll. Example: if the above results in a critical effect value of 74, then Heavy Handed results in an actual roll randomly selected between 1 and 74.
