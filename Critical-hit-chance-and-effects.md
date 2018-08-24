@@ -54,6 +54,8 @@ If a critical hit is made, another roll is performed to determine the severity o
 
 * If attacker has the Heavy Handed trait, reduce the roll by a random factor from 0 to the value of the roll. Example: if the above results in a critical effect value of 74, then Heavy Handed results in an actual roll randomly selected between 1 and 74.
 
+* Cap value to between 1 and 100 inclusive.
+
 ### Critical effect types
 
 Once the critical effect roll is completed, it is used as a lookup into a table of critical hit effects. There are three tables - one is used for the primary critical effect roll (all weapon types), and the other two are used for the secondary melee and unarmed rolls, respectively.
@@ -78,26 +80,26 @@ The following critical effects can be applied:
 
 | Aim point | Bypass Defenses | Wicked Hit | Knockdown | Injure | Disarm Right | Disarm Left | Knockout | Break Weapon | Torn Apart | Multiple Effects |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| None | 0-29 | 30-49 | 50-74 | 75-87 | | | 88-96 | | | 97-100 |
-| Torso | 0-24 | 25-49 | 50-79 | 80-92 | | | 93-97 | | | 98-100 |
-| Head | 0-24 | 25-49 | 50-62 | 63-77 | | | 78-95 | | 96 | 97-100 |
-| Eyes | 0-19 | 20-49 | 50-54 | 55-82 | | | 83-97 | | 98 | 99-100 |
-| Right Arm | 0-29 | 30-49 | 50-54 | 55-82 | 83-94 | | | 95-99 | | 100 |
-| Left Arm | 0-29 | 30-49 | 50-54 | 55-82 | | 83-94 | | 95-99 | | 100 |
-| Groin | 0-19 | 20-54 | 55-69 | 70-84 | | | 85-89 | | 90 | 91-100 |
-| Left Leg | 0-19 | 20-34 | 35-74 | 75-96 | | | | | | 97-100 |
-| Right Leg | 0-19 | 20-34 | 35-74 | 75-96 | | | | | | 97-100 |
+| None | 1-29 | 30-49 | 50-74 | 75-87 | | | 88-96 | | | 97-100 |
+| Torso | 1-24 | 25-49 | 50-79 | 80-92 | | | 93-97 | | | 98-100 |
+| Head | 1-24 | 25-49 | 50-62 | 63-77 | | | 78-95 | | 96 | 97-100 |
+| Eyes | 1-19 | 20-49 | 50-54 | 55-82 | | | 83-97 | | 98 | 99-100 |
+| Right Arm | 1-29 | 30-49 | 50-54 | 55-82 | 83-94 | | | 95-99 | | 100 |
+| Left Arm | 1-29 | 30-49 | 50-54 | 55-82 | | 83-94 | | 95-99 | | 100 |
+| Groin | 1-19 | 20-54 | 55-69 | 70-84 | | | 85-89 | | 90 | 91-100 |
+| Left Leg | 1-19 | 20-34 | 35-74 | 75-96 | | | | | | 97-100 |
+| Right Leg | 1-19 | 20-34 | 35-74 | 75-96 | | | | | | 97-100 |
 
 **Secondary effects table for Melee Weapons (effective behavior due to bug)**
 
 | Aim point | Bypass Defenses | Wicked Hit | Knockdown | Injure | Disarm Right | Disarm Left | Knockout | Break Weapon | Torn Apart | Multiple Effects |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| None | 0-14 | 15-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
-| Torso | 0-24 | 25-44 | 45-64 | 65-84 | 85-100 | | | | | |
-| Head | 0-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
-| Eyes | 0-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
-| Right Arm | 0-19 | 20-39 | 40-59 | 60-79 | 80-99 | | 100 | | | |
-| Left Arm | 0-19 | 20-39 | 40-59 | 60-79 | | 80-84 | | 85-100 | | |
-| Groin | 0-19 | 20-39 | 40-59 | | 60-64 | | 65-94 | 95-100 | | |
-| Left Leg | 0-19 | 20-39 | | 40-44 | | 45-74 | 75-84 | | | 85-100 | 
-| Right Leg | 0-19 | | 20-24 | | 25-54 | 55-64 | | | 65-69 | 70-100 | 
+| None | 1-14 | 15-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Torso | 1-24 | 25-44 | 45-64 | 65-84 | 85-100 | | | | | |
+| Head | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Eyes | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Right Arm | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | | 100 | | | |
+| Left Arm | 1-19 | 20-39 | 40-59 | 60-79 | | 80-84 | | 85-100 | | |
+| Groin | 1-19 | 20-39 | 40-59 | | 60-64 | | 65-94 | 95-100 | | |
+| Left Leg | 1-19 | 20-39 | | 40-44 | | 45-74 | 75-84 | | | 85-100 | 
+| Right Leg | 1-19 | | 20-24 | | 25-54 | 55-64 | | | 65-69 | 70-100 | 
