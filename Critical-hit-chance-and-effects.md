@@ -66,7 +66,7 @@ The following critical effects can be applied:
 * **Wicked Hit:** This applies a x2 damage multiplier to the hit.
 * **Knockdown:** Knocks the target down, forcing it to spend AP to stand or recover. Should the target have insufficient AP, subsequent attacks on the target will have accuracy and critical bonuses.
 * **Injury:** Injures the body part targeted in an aimed attack, or a random body part if not aimed.
-* **Disarm Right/Left:** Appears to be bugged. The code will check if a weapon is in the corresponding hand of the target, and will drop it, but only if a specific flag is set in the weapon entity. I have not yet found a weapon with this flag set. Because of this, this critical type is the worst outcome, since it has no more effect than a normal hit.
+* **Disarm Right/Left:** Appears to be bugged. The code will check if a weapon is in the corresponding hand of the target, and will drop it, but only if a specific flag is set in the weapon entity. I have not yet found a weapon with this flag set. Because of this, this critical type is the worst outcome, since it has no more effect than a normal hit, even though it randomly returns a message of Bypass Defenses or Wicked Hit.
 * **Knockout:** Target is knocked unconscious. Accuracy and critical bonuses for Knockdown also apply to knockout.
 * **Break Weapon:** Breaks the current weapon the target is using.
 * **Torn Apart:** A roll (1-10) is made against the target's Luck stat. If target passes the check (its Luck is equal or higher), this effect applies a x4 damage multiplier. If the target fails the roll, select a random integer from 0-99, add 4, and set the damage multiplier to that (maximum 103x damage).
