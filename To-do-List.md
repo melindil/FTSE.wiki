@@ -7,12 +7,21 @@ Tasks ready to code for next release:
 * (Done) Add command-line option to select configuration file to use (useful with multiple mods installed)
 * (Done) Add config-file option to specify Lua script file name
 
+Tasks for 0.40:
+* Bug fixes: Critical effect bugs on disarm and effect table lookup, damage calculation of Bonus H2H damage/attack
+
 # Research tasks
 * Class member layout for other entity types: Weapon, Armor, Consumable, Inventory
 
 * Look into other existing bugged perks/traits (Night Person, Ghost, Drunk status)
 
-* Look into vehicle bugs - using wrong sounds for weapons, and driver skills rather than Gunner
+* Vehicle crouch/prone bug
+
+* Burst bug - check and confirm behaviors and current hex patch
+
+* Random encounters crash
+
+* Look into other vehicle bugs - using wrong sounds for weapons, and driver skills rather than Gunner
 
 * Check and eliminate any hardcoded limit on vehicle passengers
 
