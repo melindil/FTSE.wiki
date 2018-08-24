@@ -2,6 +2,8 @@
 
 Depending on weapon type, there may be one or two rolls to determine if a hit is a critical hit.
 
+**Primary critical hit check**
+
 The first check applies to all weapon types. The following factors apply to the critical chance:
 
 * Base critical hit chance, from Luck, traits (Finesse) and perks (More Critical)
@@ -17,6 +19,8 @@ The first check applies to all weapon types. The following factors apply to the 
 * Bonus from to-hit roll: If the chance to hit exceeds the hit-chance roll by more than 10, then divide the difference by 10, round down, and add. Example: if chance to hit is 95%, and hit roll is 47, add (95-47) / 10 = 4 to critical chance.
 
 If a critical hit is made, the effect is determined from the first table below.
+
+**Secondary critical hit check**
 
 For melee or unarmed attacks, with maximum range less than 5 hexes, and the target is not a "GunTurret" type, a second roll is made, with a different chance calculation:
 
@@ -36,7 +40,7 @@ For melee or unarmed attacks, with maximum range less than 5 hexes, and the targ
 
 Should a critical hit be made, the effects will be determined from the second (melee) or third (unarmed) tables below. **See note below about a bug on these tables.**
 
-Should both critical roll checks succeed, then the critical effect logic below is run twice, once for each result. Multiple effects can be applied due to this, but each possible effect can only be applied once (example: if both effect rolls were "Wicked Hit", then the damage multiplier is only 2x, not 4x).
+Should both primary and secondary critical roll checks succeed, then the critical effect logic below is run twice, once for each result. Multiple effects can be applied due to this, but each possible effect can only be applied once (example: if both effect rolls were "Wicked Hit", then the damage multiplier is only 2x, not 4x).
 
 ### Critical effects roll
 
@@ -50,12 +54,28 @@ If a critical hit is made, another roll is performed to determine the severity o
 
 * If attacker has the Heavy Handed trait, reduce the roll by a random factor from 0 to the value of the roll. Example: if the above results in a critical effect value of 74, then Heavy Handed results in an actual roll randomly selected between 1 and 74.
 
+### Critical effect types
+
+Once the critical effect roll is completed, it is used as a lookup into a table of critical hit effects. There are three tables - one is used for the primary critical effect roll (all weapon types), and the other two are used for the secondary melee and unarmed rolls, respectively.
+
+The following critical effects can be applied:
+
+* **Bypasses Defenses:** This sets the target's damage threshold and reduction to zero.
+* **Wicked Hit:** This applies a x2 damage multiplier to the hit.
+* **Knockdown:** Knocks the target down, forcing it to spend AP to stand or recover. Should the target have insufficient AP, subsequent attacks on the target will have accuracy and critical bonuses.
+* **Injury:** Injures the body part targeted in an aimed attack, or a random body part if not aimed.
+* **Disarm Right/Left:** Appears to be bugged. The code will check if a weapon is in the corresponding hand of the target, and will drop it, but only if a specific flag is set in the weapon entity. I have not yet found a weapon with this flag set. Because of this, this critical type is the worst outcome, since it has no more effect than a normal hit.
+* **Knockout:** Target is knocked unconscious. Accuracy and critical bonuses for Knockdown also apply to knockout.
+* **Break Weapon:** Breaks the current weapon the target is using.
+* **Torn Apart:** A roll (1-10) is made against the target's Luck stat. If target passes the check (its Luck is equal or higher), this effect applies a x4 damage multiplier. If the target fails the roll, select a random integer from 0-99, add 4, and set the damage multiplier to that (maximum 103x damage).
+* **Multiple Effects:** Roll again for critical effect, between 50 and the value of the first roll minus 5. Then roll again from 1-49. Apply both effects.
+
 ### Critical effects tables
 
-Once the critical effect roll is completed, it is used as a lookup into a table of critical hit effects. There are three tables, for ranged, melee, and unarmed attacks.
+**Note: There is a major bug in the critical effect determination for the secondary critical check. The code that looks up the appropriate effect, based on severity and aim location, doesn't read the tables properly, and may even read into memory beyond the tables. This has substantial effects on the probabilities of certain outcomes, the most noticeable of which is a much higher chance for a "Torn Apart" result (maximum damage multiplier) when using unarmed attack aimed at the left leg, than in any other scenario.**
 
-**Note: There is a major bug in the critical effect determination for melee and unarmed. The code that looks up the appropriate effect, based on severity and aim location, doesn't read the table properly, and may even read into memory beyond the table. This has substantial effects on the probabilities of certain outcomes, the most noticeable of which is a much higher chance for a "torn apart" result (maximum damage multiplier) when using unarmed attack aimed at the left leg, than in any other scenario.**
+**Primary effects table**
 
-| Aim point | Bypass Defenses | Wicked Hit | Knockdown | Injure | Disarm Right | Disarm Left | Knockout | Break Weapon | "Torn Apart" | Multiple Effects |
+| Aim point | Bypass Defenses | Wicked Hit | Knockdown | Injure | Disarm Right | Disarm Left | Knockout | Break Weapon | Torn Apart | Multiple Effects |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | | | | | |
+| None | 0-29 | 30-49 | 50-74 | 75-87 | | | 88-96 | | | 97-100 |
