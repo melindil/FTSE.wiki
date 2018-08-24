@@ -87,3 +87,17 @@ The following critical effects can be applied:
 | Groin | 0-19 | 20-54 | 55-69 | 70-84 | | | 85-89 | | 90 | 91-100 |
 | Left Leg | 0-19 | 20-34 | 35-74 | 75-96 | | | | | | 97-100 |
 | Right Leg | 0-19 | 20-34 | 35-74 | 75-96 | | | | | | 97-100 |
+
+**Secondary effects table for Melee Weapons (effective behavior due to bug)**
+
+| Aim point | Bypass Defenses | Wicked Hit | Knockdown | Injure | Disarm Right | Disarm Left | Knockout | Break Weapon | Torn Apart | Multiple Effects |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| None | 0-14 | 15-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Torso | 0-24 | 25-44 | 45-64 | 65-84 | 85-100 | | | | | |
+| Head | 0-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Eyes | 0-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Right Arm | 0-19 | 20-39 | 40-59 | 60-79 | 80-99 | | 100 | | | |
+| Left Arm | 0-19 | 20-39 | 40-59 | 60-79 | | 80-84 | | 85-100 | | |
+| Groin | 0-19 | 20-39 | 40-59 | | 60-64 | | 65-94 | 95-100 | | |
+| Left Leg | 0-19 | 20-39 | | 40-44 | | 45-74 | 75-84 | | | 85-100 | 
+| Right Leg | 0-19 | | 20-24 | | 25-54 | 55-64 | | | 65-69 | 70-100 | 
