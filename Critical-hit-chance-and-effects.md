@@ -14,9 +14,9 @@ The first check applies to all weapon types. The following factors apply to the 
 * +5 if sneak attack
 * If the attacker's skill is greater than 100, then add (skill-100) / 10
 * For living targets: add (attacker's Doctor skill - 30) / 15
-* For mechanical target's: add (attacker's Science skill - 30) / 15
+* For mechanical targets: add (attacker's Science skill - 30) / 15
 * +5 if target is prone and attacker is using a weapon with range < 3
-* Bonus from to-hit roll: If the chance to hit exceeds the hit-chance roll by more than 10, then divide the difference by 10, round down, and add. Example: if chance to hit is 95%, and hit roll is 47, add (95-47) / 10 = 4 to critical chance.
+* Bonus from to-hit roll: If the chance to hit exceeds the to-hit roll by more than 10, then divide the difference by 10, round down, and add. Example: if chance to hit is 95%, and hit roll is 47, add (95-47) / 10 = 4 to critical chance.
 
 If a critical hit is made, the effect is determined from the first table below.
 
