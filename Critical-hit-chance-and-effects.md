@@ -18,7 +18,14 @@ The first check applies to all weapon types. The following factors apply to the 
 * +5 if target is prone and attacker is using a weapon with range < 3
 * Bonus from to-hit roll: If the chance to hit exceeds the to-hit roll by more than 10, then divide the difference by 10, round down, and add. Example: if chance to hit is 95%, and hit roll is 47, add (95-47) / 10 = 4 to critical chance.
 
-If a critical hit is made, the effect is determined from the first table below.
+If a critical hit is made, the effect is determined from the first table below. The margin of success is used in the effect calculation below.
+
+If the roll fails, two additional checks are made:
+
+* If attacker has the Slayer perk, and is using Unarmed attack, automatically succeed the critical hit.
+* If attacker has Sniper perk, and is using a Long or Scoped weapon mode, then roll 0-10 against attacker's Luck stat. If the roll is lesser or equal to Luck, then automatically succeed the critical hit.
+
+In either scenario, a random value from 0-99 is generated as the "margin".
 
 **Secondary critical hit check**
 
@@ -48,7 +55,7 @@ If a critical hit is made, another roll is performed to determine the severity o
 
 * Start with a random roll from 0 to 99
 
-* Roll a random number between 1 and the difference between critical hit chance and critical hit roll. Example: if critical chance is 10%, and the critical hit roll was 3, then  choose a random value from 1 to (10 - 3 = 7) and add that value to the first roll.
+* Roll a random number between 1 and the margin on the critical hit check. Example: if critical chance is 10%, and the critical hit roll was 3, then  choose a random value from 1 to (10 - 3 = 7) and add that value to the first roll.
 
 * Multiply the current value by 1.2 if the attacker has the Better Criticals perk (take note that this isn't adding a constant 20 to the roll, so low outcomes are still possible)
 
