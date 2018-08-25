@@ -23,7 +23,7 @@ If a critical hit is made, the effect is determined from the first table below. 
 If the roll fails, two additional checks are made:
 
 * If attacker has the Slayer perk, and is using Unarmed attack, automatically succeed the critical hit.
-* If attacker has Sniper perk, and is using a Long or Scoped weapon mode, then roll 0-10 against attacker's Luck stat. If the roll is lesser or equal to Luck, then automatically succeed the critical hit.
+* If attacker has Sniper perk, and is using a Long or Scoped weapon mode, then roll 0-10 against attacker's Luck stat. If the roll is lesser or equal to Luck, then automatically succeed the critical hit. (This assumes the hex patch for fixing Sniper has been applied. Without that fix, the Luck roll is always compared against 0, with only a 9% chance of succeeding.)
 
 In either scenario, a random value from 0-99 is generated as the "margin".
 
