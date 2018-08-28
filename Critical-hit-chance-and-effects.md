@@ -110,3 +110,17 @@ The following critical effects can be applied:
 | Groin | 1-19 | 20-39 | 40-59 | | 60-64 | | 65-94 | 95-100 | | |
 | Left Leg | 1-19 | 20-39 | | 40-44 | | 45-74 | 75-84 | | | 85-100 | 
 | Right Leg | 1-19 | | 20-24 | | 25-54 | 55-64 | | | 65-69 | 70-100 | 
+
+**Secondary effects table for Unarmed (effective behavior due to bug)**
+
+| Aim point | Bypass Defenses | Wicked Hit | Knockdown | Injure | Disarm Right | Disarm Left | Knockout | Break Weapon | Torn Apart | Multiple Effects |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| None | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Torso | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Head | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Eyes | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | 100 | | | | |
+| Right Arm | 1-19 | 20-39 | 40-59 | 60-79 | 80-99 | | | 100 | | |
+| Left Arm | 1-19 | 20-39 | 40-59 | 60-79 | | | 80-84 | 85 | | 86-100 |
+| Groin | 1-19 | 20-39 | 40-59 | | | 60-64 | 65 | | 66 | 67-100 |
+| Left Leg | 1-19 | 20-39 | | | 40-44 | 45 | | 46 | 47-100 |  |
+| Right Leg | 1-19 | | | 20-24 | 25 | | 26 | 27-100 | | |
