@@ -2,7 +2,7 @@ For this example, we will be creating the following custom perk:
 
 **Hulk Smash!**
 
-Requirements: Level 16, Doctor 50%
+Requirements: Level 16, EN 5, Doctor 50%
 
 Perk Levels: 1
 
