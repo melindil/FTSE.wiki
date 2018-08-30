@@ -26,6 +26,7 @@ function OnStart ()
                requiredamt1 = 50,
                requiredEN = 5
               }
+    -- We replace unused perk 18, "fortuneFinder"
     hookexecutor:ReplacePerk(newperk, 18)
 end
 
