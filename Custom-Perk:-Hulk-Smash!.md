@@ -52,6 +52,8 @@ function OnRadiated(e)
       -- been applied, and how long that bonus should persist.
       if e:GetAttribute("hulkSmash", ACTOR_TABLE_TEMPORARY) == 0 then
         -- Actor has the perk but not the bonus yet, apply it
+
+        -- For debugging purposes, we can log a message to FTSE.log
         logger:log(e["name"] .. " gains hulkSmash")
         -- Give a visual indication to the player - text above the
         -- character's head.
