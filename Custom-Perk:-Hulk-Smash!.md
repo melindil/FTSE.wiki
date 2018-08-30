@@ -58,7 +58,8 @@ function OnRadiated(e)
         -- Give a visual indication to the player - text above the
         -- character's head.
         e:DisplayMessage("<Cg>HULK SMASH!")
-        -- Apply the bonus
+        -- Apply the bonus. The second parameter to ApplyBonus
+        -- indicates if the bonus is temporary (false) or permanent (true)
         bonus = {strength=2, radiationResist=75}
         e:ApplyBonus(bonus,false)
       end
