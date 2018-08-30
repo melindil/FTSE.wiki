@@ -17,7 +17,7 @@ ACTOR_TABLE_TEMPORARY = 2
 ACTOR_TABLE_CURRENT = 3
 
 function OnStart ()
-    -- We create the new perk by using the hookexecutor:Replace perk 
+    -- We create the new perk by using the hookexecutor:ReplacePerk 
     -- function at game startup.
     newperk = {name = "hulkSmash",
                minlevel = 16,
