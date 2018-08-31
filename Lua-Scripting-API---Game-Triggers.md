@@ -151,6 +151,6 @@ This function is called whenever the game needs to convert the days, hours, minu
 
 Note that only minimal testing has been done with changing time calculation, so there may still be bugs in this area.
 
-The single parameter is a table of the expanded game time for (as returned by MsecToDayHMS). This table should be modified to the correct values for year, month, day, etc., and that object returned to the caller.
+The single parameter is a table of the expanded game time (as returned by MsecToDayHMS). This table should be modified to the correct values for year, month, day, etc., and that object returned to the caller.
 
 Example: See the example [[Custom Perk: Night Person]].
