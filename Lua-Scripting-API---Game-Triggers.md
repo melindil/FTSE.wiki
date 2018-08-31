@@ -82,3 +82,33 @@ The parameter to the function is an [[Actor|Lua Scripting API - Available Functi
 Since the game engine is guaranteed to have been started prior to this trigger firing, any FTSE function can be called by OnLongTick.
 
 Example: See the example [[Custom Perk: Hulk Smash!]].
+
+### OnRadiated
+
+``` Lua
+function OnRadiated(actor)
+  -- your code here
+end
+```
+
+This trigger is called whenever an actor has its radiation counter updated due to standing in/near a radiated area.
+
+The parameter to the function is an [[Actor|Lua Scripting API - Available Functions#Actor]] object, which provides information about which actor has taken the radiation effect.
+
+Since the game engine is guaranteed to have been started prior to this trigger firing, any FTSE function can be called by OnRadiated.
+
+Example: See the example [[Custom Perk: Hulk Smash!]].
+
+### OnVariableChanged
+
+``` Lua
+function OnVariableChanged(key,value,campaign)
+  -- your code here
+end
+```
+
+The OnVariableChanged trigger is called whenever any mission or campaign variable has had its value changed. The variable name is passed in the "key" parameter, its new value passed in the "value" parameter, and the "campaign" parameter is a Boolean flag indicating if the variable changed is a CVAR (true) or mission variable (false).
+
+Since the game engine is guaranteed to have been started prior to this trigger firing, any FTSE function can be called by OnVariableChanged.
+
+Example: See the example [[]].
