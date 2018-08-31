@@ -112,3 +112,45 @@ The OnVariableChanged trigger is called whenever any mission or campaign variabl
 Since the game engine is guaranteed to have been started prior to this trigger firing, any FTSE function can be called by OnVariableChanged.
 
 Example: See the example [[Using Mission Variables to Grant Perks]].
+
+### MsecToDayHMS
+
+``` Lua
+function MsecToDayHMS(ms,scale)
+  -- your code here
+end
+```
+
+This trigger is called whenever the game engine needs to convert its internal millisecond timer to game time. This will allow Lua scripts to redefine time information within the game (e.g. to change the length of minutes, hours, or days).
+
+Note that only minimal testing has been done with changing time calculation, so there may still be bugs in this area.
+
+The "ms" parameter is the current game timer in milliseconds, and the "scale" parameter is a Boolean flag indicating whether the in-game scale factor should be applied in the calculation (one real-time second = 3 seconds on the displayed game time). 
+
+The function must return a table with the millisecond timer being expanded into the following fields (all are case sensitive):
+
+* year (must be 0)
+* month (must be 0)
+* day
+* hour
+* minute
+* second
+* msec
+
+Example: See the example [[Custom Perk: Night Person]].
+
+### AddBaseToGameTime
+
+``` Lua
+function AddBaseToGameTime(gametime)
+  -- your code here
+end
+```
+
+This function is called whenever the game needs to convert the days, hours, minutes, and seconds of the game timer into an actual formatted date/time. This includes adding the base start time for the campaign (Jan 1 2197 06:29:00), and counting days into years and months. The trigger allows for Lua code to change these calculations (e.g. to implement a new calendar system).
+
+Note that only minimal testing has been done with changing time calculation, so there may still be bugs in this area.
+
+The single parameter is a table of the expanded game time for (as returned by MsecToDayHMS). This table should be modified to the correct values for year, month, day, etc., and that object returned to the caller.
+
+Example: See the example [[Custom Perk: Night Person]].
