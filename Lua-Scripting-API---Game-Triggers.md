@@ -66,3 +66,19 @@ function DefaultStyleChanges(style)
   style:SetColorTags(0.45,0.3,0)
 end
 ```
+
+### OnLongTick
+
+``` Lua
+function OnLongTick(actor)
+  -- your code here
+end
+```
+
+Inside the Fallout Tactics engine, there is a routine that is called for every Actor object for each 10 seconds of game time that passes. OnLongTick allows the Lua code to execute behaviors for Actors within that routine.
+
+The parameter to the function is an [[Actor|Lua Scripting API - Available Functions#Actor]] object, which provides information about which actor has reached the 10-second timer, and provides functions for operating with the in-game Actor object.
+
+Since the game engine is guaranteed to have been started prior to this trigger firing, any FTSE function can be called by OnLongTick.
+
+Example: See the example [[Custom Perk: Hulk Smash!]].
