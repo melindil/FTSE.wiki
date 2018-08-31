@@ -111,4 +111,4 @@ The OnVariableChanged trigger is called whenever any mission or campaign variabl
 
 Since the game engine is guaranteed to have been started prior to this trigger firing, any FTSE function can be called by OnVariableChanged.
 
-Example: See the example [[]].
+Example: See the example [[Using Mission Variables to Grant Perks]].
