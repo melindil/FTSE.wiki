@@ -17,6 +17,8 @@ OnStart is called at the very beginning of the BOS.EXE startup, just after comma
 * hookexecutor:ReplacePerk
 * logger:log
 
+Example: See the example [[Custom Perk: Hulk Smash!]].
+
 ### OnLocaleLoad
 
 ``` Lua
