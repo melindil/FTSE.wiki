@@ -46,7 +46,7 @@ end
 
 The DefaultStyleChanges trigger is called when the game initialized its color and font settings for menus, buttons, etc. This allows the Lua script to change these (only colors are supported so far).
 
-The "style" parameter is a [[Style|API#Style]] object, which contains functions that allow setting appearance values for the default style elements. See the documentation for [[Style|API#Style]] for more details.
+The "style" parameter is a [[Style|Lua Scripting API - Available Functions#Style]] object, which contains functions that allow setting appearance values for the default style elements. See the documentation for [[Style|Lua Scripting API - Available Functions#Style]] for more details.
 
 Allowed functions to use inside DefaultStyleChanges:
 
