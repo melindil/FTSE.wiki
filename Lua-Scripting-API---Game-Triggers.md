@@ -34,3 +34,35 @@ The following API functions can be called from OnLocaleLoad:
 * hookexecutor:AddLocaleString
 * logger:log
 
+Example: See the example [[Custom Perk: Hulk Smash!]].
+
+### DefaultStyleChanges
+
+``` Lua
+function DefaultStyleChanges(style)
+  -- your code here
+end
+```
+
+The DefaultStyleChanges trigger is called when the game initialized its color and font settings for menus, buttons, etc. This allows the Lua script to change these (only colors are supported so far).
+
+The "style" parameter is a [Style|API#Style] object, which contains functions that allow setting appearance values for the default style elements. See the documentation for [Style|API#Style] for more details.
+
+Allowed functions to use inside DefaultStyleChanges:
+
+* style:*
+* logger:log
+
+Example:
+
+``` Lua
+function DefaultStyleChanges(style)
+  style:SetColorDefaultText(0.9,0.6,0.0)
+  style:SetColorHighlightText(1.0,1.0,0.0)
+  style:SetColorOptionsPages(1.0,1.0,1.0)
+  style:SetColorPanelTitles(1.0,1.0,1.0)
+  style:SetColorBuffs(0.0,0.2,1.0)
+  style:SetColorDebuffs(0.0,1.0,0.0)
+  style:SetColorTags(0.45,0.3,0)
+end
+```
