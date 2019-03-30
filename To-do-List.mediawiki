@@ -14,7 +14,7 @@ Tasks for 0.40:
 
 * Vehicle crouch/prone bug
 
-* --Burst bug - check and confirm behaviors and current hex patch--
+* -Burst bug - check and confirm behaviors and current hex patch-
 
 * Random encounters crash
 
