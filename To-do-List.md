@@ -1,14 +1,16 @@
 # Implementation tasks
 Tasks ready to code for next release:
 
-Tasks for 0.40:
+Tasks for 0.45:
 
-* Hooks in combat evaluations: to-hit chance, damage, critical chance and effects
+* ~~Hooks in combat evaluations: to-hit chance, damage, critical chance and effects~~ (done)
 
-* Bug fixes: Critical effect bugs on disarm and effect table lookup, damage calculation of Bonus H2H damage/attack
+* ~~Bug fixes: Critical effect bugs on disarm and effect table lookup, damage calculation of Bonus H2H damage/attack~~ (done)
+
+* Simplify installation and use of hex patches
 
 # Research tasks
-* Class member layout for other entity types: Weapon, Armor, Consumable, Inventory
+* Class member layout for other entity types: ~~Weapon~~ (done), Armor, Consumable, Inventory
 
 * Look into other existing bugged perks/traits (Night Person, Ghost, Drunk status)
 
@@ -16,7 +18,7 @@ Tasks for 0.40:
 
 * ~~Burst bug - check and confirm behaviors and current hex patch~~
 
-* Random encounters crash
+* ~~Random encounters crash~~ (fixed)
 
 * Look into other vehicle bugs - using wrong sounds for weapons, and driver skills rather than Gunner
 
