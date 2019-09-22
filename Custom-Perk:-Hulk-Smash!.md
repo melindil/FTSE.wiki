@@ -54,7 +54,7 @@ function OnRadiated(e)
         -- Actor has the perk but not the bonus yet, apply it
 
         -- For debugging purposes, we can log a message to FTSE.log
-        logger:log(e["name"] .. " gains hulkSmash")
+        logger:log(e:GetName() .. " gains hulkSmash")
         -- Give a visual indication to the player - text above the
         -- character's head.
         e:DisplayMessage("<Cg>HULK SMASH!")
@@ -78,7 +78,7 @@ function OnLongTick(e)
     curr = curr - 1
     if curr == 0 then
       -- The counter has expired, remove the bonus
-      logger:log(e["name"] .. " hulkSmash expired")
+      logger:log(e:GetName() .. " hulkSmash expired")
       -- Indicate to the player
       e:DisplayMessage("Normal")
       -- Remove the bonus
