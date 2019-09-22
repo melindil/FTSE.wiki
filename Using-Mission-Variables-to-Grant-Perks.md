@@ -53,7 +53,7 @@ function OnVariableChanged(key,value,campaign)
       player:ApplyBonus(bonus, true)
 
       -- Notify the player: message in the combat log
-      world:CombatLog(COMBATLOG_FEW,"Felix has taught " .. player["name"] .. " something new.")
+      world:CombatLog(COMBATLOG_FEW,"Felix has taught " .. player:GetName() .. " something new.")
 
     end
   end
