@@ -1,24 +1,29 @@
 # Implementation tasks
 Tasks ready to code for next release:
 
-Tasks for 0.45:
+Tasks for 0.50:
 
-* ~~Hooks in combat evaluations: to-hit chance, damage, critical chance and effects~~ (done)
+* ~~Class member layout for other entity types: Weapon, Armor, Consumable, Inventory~~ (done)
 
-* ~~Bug fixes: Critical effect bugs on disarm and effect table lookup, damage calculation of Bonus H2H damage/attack~~ (done)
+* ~~Create entities from .ent file and destruct entities~~ (done)
 
-* Simplify installation and use of hex patches
+* ~~Add and remove entities from inventories~~ (done)
 
-# Research tasks
-* Class member layout for other entity types: ~~Weapon~~ (done), Armor, Consumable, Inventory
+* Investigate any useful hooks around equipping hand items and armors
+
+Tasks for 0.55:
+
+* Add ability to have in-game entities reference Lua table objects, including writing them to save games (would allow custom properties to be assigned to entities)
+
+* FT Improver functionality ports
+
+Other tasks for later:
+
+* Analyze and hook other combat and non-combat behaviors (first aid healing, lockpicking/traps, stealing, sneak, gambling, and value calculations for barter)
 
 * Look into other existing bugged perks/traits (Night Person, Ghost, Drunk status)
 
 * Vehicle crouch/prone bug
-
-* ~~Burst bug - check and confirm behaviors and current hex patch~~
-
-* ~~Random encounters crash~~ (fixed)
 
 * Look into other vehicle bugs - using wrong sounds for weapons, and driver skills rather than Gunner
 
@@ -29,8 +34,6 @@ Tasks for 0.45:
 # Long-term items
 
 * Remove limit on number of squad members, and research possibility of adding scroll buttons (or a bar?) to squad list displays
-
-* Allow tying Lua saved state to Fallout Tactics saved games, so that in-game entities can have fully Lua-resident extensions.
 
 * Scriptable dialog interactions (prerequisite research: triggers/actions, dialog start hook point, UI control customization, mouse click on controls)
 
