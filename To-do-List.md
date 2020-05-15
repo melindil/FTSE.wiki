@@ -25,6 +25,8 @@ Other tasks for later:
 
 # Long-term items
 
+* Allow all existing perk and trait functionality to be toggled off, in order to free up slots for fully custom implementations
+
 * Remove limit on number of squad members, and research possibility of adding scroll buttons (or a bar?) to squad list displays
 
 * Scriptable dialog interactions (prerequisite research: triggers/actions, dialog start hook point, UI control customization, mouse click on controls)
