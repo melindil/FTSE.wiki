@@ -1,16 +1,6 @@
 # Implementation tasks
 Tasks ready to code for next release:
 
-Tasks for 0.50:
-
-* ~~Class member layout for other entity types: Weapon, Armor, Consumable, Inventory~~ (done)
-
-* ~~Create entities from .ent file and destruct entities~~ (done)
-
-* ~~Add and remove entities from inventories~~ (done)
-
-* Investigate any useful hooks around equipping hand items and armors
-
 Tasks for 0.55:
 
 * Add ability to have in-game entities reference Lua table objects, including writing them to save games (would allow custom properties to be assigned to entities)
@@ -18,6 +8,8 @@ Tasks for 0.55:
 * FT Improver functionality ports
 
 Other tasks for later:
+
+* Possibility of using ammo information to overwrite weapon parameters that it doesn't already (things like spread, radial damage, etc.)
 
 * Analyze and hook other combat and non-combat behaviors (first aid healing, lockpicking/traps, stealing, sneak, gambling, and value calculations for barter)
 
