@@ -1,6 +1,6 @@
 Welcome to the FTSE wiki!
 
-[[FTSE Documentation]]
+[FTSE Documentation](https://melindil.github.io/FTSE/manual/01-introduction.md.html)
 
 [[To-do List]]
 
